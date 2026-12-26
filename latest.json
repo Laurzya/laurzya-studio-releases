@@ -1,0 +1,14 @@
+{
+  "version": "1.1.0",
+  "notes": "### Nouveautés\n- Transitions entre les morceaux : fondu enchaîné, fondu au noir, éclair blanc, glisser, balayer, cercle.\n- Autant de titres que tu veux, à déplacer directement dans l’image.\n- Musique : choisis où la chanson commence. Le bouton « Garder seulement la musique » coupe le son de toutes les vidéos.\n- Douze bruitages, et l’enregistrement de ta voix en regardant la vidéo (sur Mac, le son de la voix peut être haché, ce sera corrigé dans la prochaine version).\n- Zoom et recadrage d’un morceau, et zoom lent.\n### Corrections\n- Couleurs des photos plus justes dans la vidéo enregistrée.",
+  "notes_en": "### New\n- Transitions between pieces: crossfade, fade through black, white flash, slide, wipe, circle.\n- As many titles as you like, moved directly in the picture.\n- Music: choose where the song starts. The “Keep only the music” button mutes all the videos.\n- Twelve sound effects, and recording your voice while watching the video (on Mac, the voice may sound choppy, to be fixed in the next version).\n- Zoom and crop a piece, and slow zoom.\n### Fixes\n- More accurate photo colours in the saved video.",
+  "notes_es": "### Novedades\n- Transiciones entre los trozos: fundido encadenado, fundido a negro, destello blanco, deslizar, barrido, círculo.\n- Todos los títulos que quieras, para mover directamente en la imagen.\n- Música: elige dónde empieza la canción. El botón «Dejar solo la música» quita el sonido de todos los vídeos.\n- Doce efectos de sonido, y la grabación de tu voz mirando el vídeo (en Mac, la voz puede oírse entrecortada, se corregirá en la próxima versión).\n- Zoom y recorte de un trozo, y zoom lento.\n### Correcciones\n- Colores de las fotos más fieles en el vídeo guardado.",
+  "deb": {
+    "file": "1.1.0/laurzya-studio_1.1.0_amd64.deb",
+    "sha256": "29213bd9f3d134e590baf67152e205cffb4c5f8e782ecc0768a31c50e0d9bd33"
+  },
+  "dmg": {
+    "file": "1.1.0/laurzya-studio_1.1.0_universal.dmg",
+    "sha256": "088cc8e1d3b0f99f7969ea9c39af5a90e47b0623aaa4cad15e98aca2d24c3a56"
+  }
+}
