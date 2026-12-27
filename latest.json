@@ -7,6 +7,10 @@
     "file": "1.1.0/laurzya-studio_1.1.0_amd64.deb",
     "sha256": "29213bd9f3d134e590baf67152e205cffb4c5f8e782ecc0768a31c50e0d9bd33"
   },
+  "rpm": {
+    "file": "1.1.0/laurzya-studio-1.1.0-1.x86_64.rpm",
+    "sha256": "017df0207fdce2d2ada211c28403f002fcf5c6ed8250ffc7901a508c60eebd87"
+  },
   "dmg": {
     "file": "1.1.0/laurzya-studio_1.1.0_universal.dmg",
     "sha256": "088cc8e1d3b0f99f7969ea9c39af5a90e47b0623aaa4cad15e98aca2d24c3a56"
