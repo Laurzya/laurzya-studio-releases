@@ -29,8 +29,8 @@ pkg add -f /tmp/laurzya-studio.pkg
 
 **OpenBSD 8.0** (en root ; le nom du fichier doit rester le même)
 ```
-ftp -o /tmp/laurzya-studio-1.1.1.tgz https://raw.githubusercontent.com/Laurzya/laurzya-studio-releases/main/1.1.1/laurzya-studio-1.1.1.tgz
-pkg_add -r -D unsigned /tmp/laurzya-studio-1.1.1.tgz
+ftp -o /tmp/laurzya-studio-1.1.2.tgz https://raw.githubusercontent.com/Laurzya/laurzya-studio-releases/main/1.1.2/laurzya-studio-1.1.2.tgz
+pkg_add -r -D unsigned /tmp/laurzya-studio-1.1.2.tgz
 ```
 Pour enregistrer sa voix, OpenBSD demande d'autoriser le micro : `sysctl kern.audio.record=1`.
 

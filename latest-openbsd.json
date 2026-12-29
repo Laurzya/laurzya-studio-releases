@@ -1,7 +1,10 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
+  "notes": "### Réparé\n- La fenêtre ne se fige plus et ne plante plus quand il faut beaucoup de mémoire, ni dans une machine virtuelle sans carte graphique.\n- L'application répond aussi pendant une animation.",
+  "notes_en": "### Fixed\n- The window no longer freezes or crashes when a lot of memory is needed, nor in a virtual machine without a graphics card.\n- The app also responds during an animation.",
+  "notes_es": "### Corregido\n- La ventana ya no se congela ni falla cuando hace falta mucha memoria, ni en una máquina virtual sin tarjeta gráfica.\n- La aplicación también responde durante una animación.",
   "tgz": {
-    "file": "1.1.1/laurzya-studio-1.1.1.tgz",
-    "sha256": "7ff31e9849321df408175eaf210662bf5d60d121f29c3e65a2275819ffb6db41"
+    "file": "1.1.2/laurzya-studio-1.1.2.tgz",
+    "sha256": "b5605c7ec0f0c01cd46827d4d2671e7b0e149e439b97ef8f202e9d0df9598c39"
   }
 }
