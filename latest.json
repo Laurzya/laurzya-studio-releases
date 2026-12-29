@@ -14,5 +14,9 @@
   "dmg": {
     "file": "1.1.1/laurzya-studio_1.1.1_universal.dmg",
     "sha256": "e52a077150d8fc7e4276b143caf8f61c7d7c7a847ba558ff757fd8493de187cf"
+  },
+  "exe": {
+    "file": "1.1.3/laurzya-studio_1.1.3_x64-setup.exe",
+    "sha256": "59b2695851af78c9d5748ac20eb404f481eb6eca8cfe45fad5ba54627aaeea64"
   }
 }

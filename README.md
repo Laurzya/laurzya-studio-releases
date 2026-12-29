@@ -8,6 +8,10 @@ https://raw.githubusercontent.com/Laurzya/laurzya-studio-releases/main/laurzya-s
 
 L'application n'est pas signée par Apple : au premier lancement, aller dans Réglages Système, Confidentialité et sécurité, puis « Ouvrir quand même ».
 
+**Windows 11 (64 bits)** : [laurzya-studio_latest_x64-setup.exe](https://raw.githubusercontent.com/Laurzya/laurzya-studio-releases/main/laurzya-studio_latest_x64-setup.exe)
+
+L'installateur n'est pas encore signé : si Windows affiche un avertissement, « Informations complémentaires », puis « Exécuter quand même ».
+
 **Debian 13 / Laurzya Linux**
 ```
 wget https://raw.githubusercontent.com/Laurzya/laurzya-studio-releases/main/laurzya-studio_latest_amd64.deb
@@ -36,4 +40,4 @@ Pour enregistrer sa voix, OpenBSD demande d'autoriser le micro : `sysctl kern.au
 
 L'application prévient ensuite quand une nouvelle version existe.
 
-Utilise les logiciels libres FFmpeg et libheif. Les versions Mac et Fedora contiennent [jellyfin-ffmpeg](https://github.com/jellyfin/jellyfin-ffmpeg/releases/tag/v7.1.4-3) 7.1.4-3 (GPL), sans modification. © 2026 Laurzya.
+Utilise les logiciels libres FFmpeg et libheif. Les versions Mac, Windows et Fedora contiennent [jellyfin-ffmpeg](https://github.com/jellyfin/jellyfin-ffmpeg/releases/tag/v7.1.4-3) 7.1.4-3 (GPL), sans modification. © 2026 Laurzya.
