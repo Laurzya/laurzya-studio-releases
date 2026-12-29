@@ -20,6 +20,20 @@ wget https://raw.githubusercontent.com/Laurzya/laurzya-studio-releases/main/laur
 sudo dnf install ./laurzya-studio-latest.x86_64.rpm
 ```
 
+**FreeBSD 15.1** (en root)
+```
+fetch -o /tmp/laurzya-studio.pkg https://raw.githubusercontent.com/Laurzya/laurzya-studio-releases/main/1.1.1/laurzya-studio-1.1.1-freebsd-amd64.pkg
+pkg install -y webkit2-gtk_41 gtk3 xdg-utils polkit ffmpeg libheif gstreamer1-libav gstreamer1-plugins-good gstreamer1-plugins-bad gstreamer1-plugins-core gstreamer1-plugins-pulse
+pkg add -f /tmp/laurzya-studio.pkg
+```
+
+**OpenBSD 8.0** (en root ; le nom du fichier doit rester le même)
+```
+ftp -o /tmp/laurzya-studio-1.1.1.tgz https://raw.githubusercontent.com/Laurzya/laurzya-studio-releases/main/1.1.1/laurzya-studio-1.1.1.tgz
+pkg_add -r -D unsigned /tmp/laurzya-studio-1.1.1.tgz
+```
+Pour enregistrer sa voix, OpenBSD demande d'autoriser le micro : `sysctl kern.audio.record=1`.
+
 L'application prévient ensuite quand une nouvelle version existe.
 
 Utilise les logiciels libres FFmpeg et libheif. Les versions Mac et Fedora contiennent [jellyfin-ffmpeg](https://github.com/jellyfin/jellyfin-ffmpeg/releases/tag/v7.1.4-3) 7.1.4-3 (GPL), sans modification. © 2026 Laurzya.

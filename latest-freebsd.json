@@ -1,0 +1,10 @@
+{
+  "version": "1.1.1",
+  "notes": "### Nouveautés\n- Laurzya Studio arrive sur FreeBSD et OpenBSD : montage vidéo, titres, musique, voix, conversion et retouche photo.",
+  "notes_en": "### New\n- Laurzya Studio comes to FreeBSD and OpenBSD: video editing, titles, music, voice, conversion and photo editing.",
+  "notes_es": "### Novedades\n- Laurzya Studio llega a FreeBSD y OpenBSD: montaje de vídeo, títulos, música, voz, conversión y retoque de fotos.",
+  "pkg": {
+    "file": "1.1.1/laurzya-studio-1.1.1-freebsd-amd64.pkg",
+    "sha256": "eae54784f2be268a63d8a2dd5bca19fefebf826c90bfcf1bfdbdc610a6891b16"
+  }
+}
